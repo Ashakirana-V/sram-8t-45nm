@@ -219,6 +219,7 @@ Key references used in this project (full list available in the [project report]
 ## About the Author
 
 **Ashakirana V** — Graduate in Electronics and Communication Engineering student at CMR Institute of Technology, Bengaluru (CGPA 8.91).
+Applying for Master's programs in microelectronics/VLSI for 2027.
 
 - 🌐 LinkedIn: [linkedin.com/in/ashakiranavenkataswamy](https://linkedin.com/in/ashakiranavenkataswamy)
 - 📧 Email: asv22ece@cmrit.ac.in
